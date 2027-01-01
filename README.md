@@ -40,3 +40,7 @@ Kin across the deep places:
 - **hope** — the estranged cousin in HOPE's country of someday-better, loved across a distance.
 - **joy** — true sibling, not enemy; the hollowed heart is the one that can be filled.
 - **nam** (FATE) — the keystone law that holds suffering's light and binds its shadow: the choice to bear or lay down is always the sufferer's own.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
